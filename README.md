@@ -3,6 +3,8 @@
 
 # ParallelProgramming2
 
+# Graham is the best
+
 <!-- badges: start -->
 
 [![R-CMD-check](https://github.com/Rjannatipour/ParallelProgramming_Roaya/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/Rjannatipour/ParallelProgramming_Roaya/actions/workflows/R-CMD-check.yaml)
