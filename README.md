@@ -3,7 +3,7 @@
 
 # ParallelProgramming2
 
-# Graham is the best
+# Graham is the second best
 
 <!-- badges: start -->
 
